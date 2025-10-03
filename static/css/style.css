@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f8ff;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 30px;
+}
+h1 {
+    color: #333;
+}
+.search-box {
+    margin-top: 20px;
+}
+input[type="text"] {
+    padding: 10px;
+    width: 300px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 90%;
+}
+table, th, td {
+    border: 1px solid #aaa;
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background-color: #1e90ff;
+    color: white;
+}

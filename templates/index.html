@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie & Music Recommender</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Movie & Music Recommendation System</h1>
+        <p>Developed by: Aditya Raj - 1DA23IS002, Ankit Kumar Jha - 1DA23IS005</p>
+        <div class="search-box">
+            <form action="/movies" method="post">
+                <input type="text" name="query" placeholder="Search Movies">
+                <button type="submit">Search</button>
+            </form>
+            <form action="/songs" method="post">
+                <input type="text" name="query" placeholder="Search Songs">
+                <button type="submit">Search</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
